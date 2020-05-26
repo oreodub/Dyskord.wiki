@@ -37,6 +37,7 @@ Dyskord, a [Discord](https://discord.com/) clone, is an application where users 
 (06/11/2018)-(06/11/2018)
 
 ## Bonus Features ##
+* Private direct messages
 * Voice chat
 * Video chat
 * Users can upload emojis, gifs, pictures, etc.
