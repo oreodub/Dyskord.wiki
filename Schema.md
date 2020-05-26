@@ -55,6 +55,6 @@
 * `channel_id` references `channels`
 * index on `channel_id`
 * `author_id` references `users`
-* index on `author_id`
+* index on `author_id, unique: true`
 ***
 
