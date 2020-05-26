@@ -27,7 +27,7 @@ Dyskord, a [Discord](https://discord.com/) clone, is an application where users 
 * A server can have many channels
 * Each channel has permanently saved history that a user can scroll through 
 
-## 6. Chat ##
+## 6. Messages ##
 (06/09/2020) - (06/11/2020) 
 * Users can send messages in a channel
 * Users can edit their previous messages
