@@ -1,18 +1,60 @@
-#` users `#
+# Postgres Database Schema #
+
+## **`users`** ##
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key|
+| `username` | string |not null, indexed, unique| 
+| `email` | string |not null, indexed, unique| 
+| `image` | string |not null |
+| `profile_pic` | string | not null | 
+| `password_digest` | string | not null | 
+| `session_token` | string |not null, indexed, unique | 
+| `created_at` | string |not null | 
+| `updated_at` | string |not null | 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 ***
 
-column name	data type	details
-id	integer	not null, primary key
-username	string	not null, indexed, unique
-email	string	not null, indexed, unique
-avatar	string	not null, default
-password_digest	string	not null
-session_token	string	not null, indexed, unique
-created_at	datetime	not null
-updated_at	datetime	not null
+## **`servers`** ##
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key|
+| `name` | string |not null, indexed, unique| 
+| `image` | string |not null |
+| `owner_id` | integer | not null, indexed, foreign key | 
+| `created_at` | string |not null | 
+| `updated_at` | string |not null | 
+* `owner_id` references `users`
+* index on `name, unique: true`
+* index on `owner_id, unique: true`
 ***
-index on username, unique: true
-index on email, unique: true
-index on session_token, unique: true
 
+## **`channels`** ##
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key|
+| `name` | string |not null | 
+| `server_id` | integer | not null, indexed, foreign key | 
+| `created_at` | string |not null | 
+| `updated_at` | string |not null | 
+* `server_id` references `servers`
+* index on `server_id`
+***
+
+## **`messages`** ##
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key|
+| `body` | string |not null | 
+| `channel_id` | integer | not null, indexed, foreign key | 
+| `author_id` | integer | not null, indexed, foreign key | 
+| `created_at` | string |not null | 
+| `updated_at` | string |not null | 
+* `channel_id` references `channels`
+* index on `channel_id`
+* `author_id` references `users`
+* index on `author_id`
+***
 
