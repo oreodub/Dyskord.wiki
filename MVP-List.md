@@ -1,1 +1,1 @@
-.
+Dyskord, a [Discord](https://discord.com/) clone, is an application where users can communicate over voice, video, and text.
