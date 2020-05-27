@@ -46,6 +46,19 @@
            },
        },
 
+   server_users: {
+           1: {
+              id: 1,
+              server_id: 44
+              user_id: 17
+           },
+           2: {
+              id: 2,
+              server_id: 44
+              user_id: 77
+           },
+       },
+
     users: {
       17: {
         id: 17,
