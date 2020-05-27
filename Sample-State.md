@@ -77,7 +77,7 @@
     login: ["Invalid username/password"],
     messages: ["Cannot send blank messages"],
   },
-  session: { currentUserId: 17 }
+  session: { current_user_id: 17 }
 }
 
 ```
