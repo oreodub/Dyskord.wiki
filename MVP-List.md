@@ -9,6 +9,7 @@ Dyskord, a [Discord](https://discord.com/) clone, is an application where users 
 * New users can register an account
 * Registered users can sign in and log out
 * Logged out users cannot use any functionality of a logged in user such as creating servers and sending messages
+* Logged out users can only sign in
 * A demo login allows users to create and join servers and send messages
 * Users can upload a profile picture
 * Profile shows what servers a user is in 
