@@ -6,8 +6,6 @@
 | `id` | integer | not null, primary key|
 | `username` | string |not null, indexed, unique| 
 | `email` | string |not null, indexed, unique| 
-| `image` | string |not null |
-| `profile_pic` | string | not null | 
 | `password_digest` | string | not null | 
 | `session_token` | string |not null, indexed, unique | 
 | `created_at` | string |not null | 
@@ -22,13 +20,24 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
 | `name` | string |not null, indexed, unique| 
-| `image` | string |not null |
 | `owner_id` | integer | not null, indexed, foreign key | 
 | `created_at` | string |not null | 
 | `updated_at` | string |not null | 
 * `owner_id` references `users`
 * index on `name, unique: true`
 * index on `owner_id, unique: true`
+***
+
+## **`server_users`** ##
+| column name | data type | details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key|
+| `server_id` | integer | not null, indexed, foreign key | 
+| `user_id` | integer | not null, indexed, foreign key | 
+| `created_at` | string |not null | 
+| `updated_at` | string |not null | 
+* `users` `has_many` `servers` through `server_id`
+* `servers` `has_many` `users` through `user_id`
 ***
 
 ## **`channels`** ##
