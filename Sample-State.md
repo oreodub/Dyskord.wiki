@@ -36,16 +36,16 @@
               id: 22,
               private: false,
               name: "Cool Dudes",
-              ownerId: 55
-              channelIds: [5, 10, 15]
+              ownerId: 55,
+              channelIds: [5, 10, 15],
               userIds: [6, 11, 16, 77]
            },
            44: {
               id: 44,
-              name: "Pi Delta Psi",
               private: false,
-              ownerIds: 17
-              channelIds: [1, 2]
+              name: "Pi Delta Psi",
+              ownerIds: 17,
+              channelIds: [1, 2],
               userIds: [11, 16, 25, 26, 34]
            },
        },
