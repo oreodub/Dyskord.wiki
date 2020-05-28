@@ -19,6 +19,7 @@
 | column name | data type | details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key|
+| `private` | boolean | not null |
 | `name` | string |not null, indexed, unique| 
 | `owner_id` | integer | not null, indexed, foreign key | 
 | `created_at` | string |not null | 
@@ -26,6 +27,7 @@
 * `owner_id` references `users`
 * index on `name, unique: true`
 * index on `owner_id, unique: true`
+* `private` is used to determine a direct message server or multi-user server
 ***
 
 ## **`server_users`** ##
