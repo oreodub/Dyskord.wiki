@@ -40,6 +40,7 @@
 | `updated_at` | string |not null | 
 * `users` `has_many` `servers` through `server_id`
 * `servers` `has_many` `users` through `user_id`
+* index on `[:user_id, :server_id], unique: true`
 ***
 
 ## **`channels`** ##
@@ -64,8 +65,8 @@
 | `created_at` | string |not null | 
 | `updated_at` | string |not null | 
 * `channel_id` references `channels`
-* index on `channel_id`
 * `author_id` references `users`
-* index on `author_id, unique: true`
+* index on `channel_id`
+* index on `author_id`
 ***
 
