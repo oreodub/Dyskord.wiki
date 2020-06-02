@@ -12,11 +12,14 @@ The following routes are defined in `App` and will render components
 * `/signup`
     * `SessionForm`
 
-    
+* `/servers`
+    * `ServerIndex`
 * `/servers/:id`
     * `ServerShow`
-    * `/servers/:id/channels`
-          * `ChannelIndex`
+
+* `/servers/:id/channels`
+    * `ChannelIndex`
+
     * `/servers/:server_id/channels/:id`
           * `ChannelShow`
 
